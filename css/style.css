@@ -1,0 +1,104 @@
+
+:root{
+    --primary:#2563eb;
+    --secondary:#7c3aed;
+    --accent:#06b6d4;
+    --light:#f8fafc;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f8ff;
+}
+
+/* Navbar */
+.navbar{
+    background:rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* Hero */
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(135deg,#2563eb,#7c3aed,#06b6d4);
+    color:white;
+}
+
+.hero h1{
+    font-size:3.8rem;
+    font-weight:800;
+}
+
+.hero p{
+    font-size:1.2rem;
+}
+
+/* Buttons */
+.btn-custom{
+    background:white;
+    color:#2563eb;
+    border-radius:50px;
+    padding:12px 30px;
+    font-weight:600;
+}
+
+.btn-custom:hover{
+    background:#f3f4f6;
+}
+
+/* Cards */
+.journal-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.journal-card:hover{
+    transform:translateY(-10px);
+}
+
+.card-top{
+    height:8px;
+    background:linear-gradient(90deg,#2563eb,#7c3aed,#06b6d4);
+}
+
+/* Statistics */
+.stats{
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat-box h2{
+    font-weight:800;
+    color:#2563eb;
+}
+
+/* Featured */
+.feature-section{
+    background:linear-gradient(135deg,#eff6ff,#f5f3ff);
+}
+
+/* CTA */
+.cta{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    border-radius:25px;
+}
+
+.footer{
+    background:#111827;
+    color:white;
+}
+
+.badge-custom{
+    background:#e0e7ff;
+    color:#4338ca;
+    padding:8px 14px;
+    border-radius:50px;
+}
